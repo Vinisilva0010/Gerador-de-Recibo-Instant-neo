@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Gerador de Recibo Instantâneo",
+  "description": "An application for instantly creating and printing professional receipts. Users can input payment and client details to generate a receipt for PDF download or printing, without any sensitive data being stored.",
+  "requestFramePermissions": []
+}
